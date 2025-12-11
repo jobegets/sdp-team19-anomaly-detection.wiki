@@ -35,5 +35,5 @@ The results were drastically different when training and testing a model with al
 ## References
 
 1. IBM. "What is exploratory data analysis (EDA)?" https://www.ibm.com/think/topics/exploratory-data-analysis
-2. 
+2. C. Sun, Z. He, H. Lin, L. Cai, H. Cai & M. Gao, “Anomaly detection of power battery pack using gated recurrent units based variational autoencoder,” *Applied Soft Computing*, vol. 132, p. 109903, 2023. doi:10.1016/j.asoc.2022.109903. [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1568494622009528)
 3. Geeks for Geeks. "The Relationship Between High Dimensionality and Overfitting." https://www.geeksforgeeks.org/machine-learning/the-relationship-between-high-dimensionality-and-overfitting/

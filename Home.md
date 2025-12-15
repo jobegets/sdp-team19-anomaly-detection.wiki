@@ -1,3 +1,13 @@
+# Contributions
+
+Maeve: 
+- [Home](https://github.com/jobegets/sdp-team19-anomaly-detection/wiki)
+- [Exploratory Data Analysis](https://github.com/jobegets/sdp-team19-anomaly-detection/wiki/Exploratory-Data-Analysis)
+
+Jobe:
+- [Getting Started](https://github.com/jobegets/sdp-team19-anomaly-detection/wiki/Getting-Started)
+- [Project Structure](https://github.com/jobegets/sdp-team19-anomaly-detection/wiki/Project-Structure)
+
 ## What Is Owl Integrations?
 
 OWL Integrations aims to bring reliable connectivity to all environments, especially ones that remain out of reach of current systems [1]. They achieve this using their Internet-of-Things (IoT) devices known as DuckLinks. These devices are designed to communicate over the long-range protocol LoRa and form mesh networks. Any data collected by the DuckLinks is aggregated on their cloud software, the Duck Management System, which allows for remote visualization and device monitoring. The products have been utilized in a variety of industries including agriculture, asset tracking, space, and defense [1].

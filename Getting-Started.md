@@ -91,7 +91,10 @@ git clone https://github.com/jobegets/sdp-team19-anomaly-detection.git
 # 5. Run simulation 
 uv run src/deploy/coral_inference.py
 ```
-You should see the anomaly scores in the terminal!
+You should see the anomaly scores in the terminal! e.g.:
+<img width="844" height="699" alt="image" src="https://github.com/user-attachments/assets/e67e48f1-ae45-4907-8066-a38c9ce2ea83" />
+
+
 
 
 

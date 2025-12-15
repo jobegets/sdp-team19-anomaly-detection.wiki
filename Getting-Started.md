@@ -2,7 +2,7 @@
 
 ## Hugging Face
 
-See [Project Structure] for a more detailed look at this project.
+See [Project Structure](https://github.com/jobegets/sdp-team19-anomaly-detection/wiki/Project-Structure) for a more detailed look at this project.
 
 The FSAE dataset is hosted on hugging face. This allows for our dataset to live in an isolated environment, providing a history of changes. Hugging Face also allows us to separate our dataset explicitly into training and evaluation which will be helpful in the future. The other moving parts of our project pull from here only when necessary.
 

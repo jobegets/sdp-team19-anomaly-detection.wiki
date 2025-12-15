@@ -21,7 +21,7 @@ hf auth login # should be prompted to enter your PAT
 hf download jobegets/ev-fsae-testing --repo-type dataset --local-dir ./test-data
 ```
 
-## uv Package / Project Manager
+## `uv` Package / Project Manager
 
 `uv` is a super helpful tool that improves our workflow, e.g. managing dependencies and virtual environments. 
 

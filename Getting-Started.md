@@ -1,4 +1,4 @@
-# Prereqs
+# Prerequisites
 
 ## Hugging Face
 

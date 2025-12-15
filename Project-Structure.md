@@ -208,3 +208,11 @@ FUNCTIONS
         Returns:
             None. Metrics are logged.
 ```
+
+#### Example Output
+<img width="1393" height="808" alt="image" src="https://github.com/user-attachments/assets/2787667c-2db6-4869-ad5a-41379f19e77d" />
+<img width="1393" height="808" alt="image" src="https://github.com/user-attachments/assets/450a3f7e-3e81-488f-8482-ff93e3d64019" />
+<img width="1393" height="808" alt="image" src="https://github.com/user-attachments/assets/20bf688f-2aa5-41a6-9b33-2587fc8ff32a" />
+<img width="827" height="251" alt="image" src="https://github.com/user-attachments/assets/d1248f76-bf25-4e87-81f8-7b0fc805836b" />
+
+

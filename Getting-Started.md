@@ -57,6 +57,28 @@ uv run src/models/isolation_forest.py
 ```
 Fingers crossed, you should see some helpful graphs and model evaluation in your terminal!
 
+An output should look something like this:
+```bash
+Saved model artifact to /Users/jobegoetz/Documents/GitHub/sdp-team19-anomaly-detection/artifacts/isolation_forest.pkl
+Total BMS-fault points: 356
+Fault points flagged anomalous: 241
+Coverage of faults: 67.70%
+
+Total normal points: 1994
+Normal points flagged anomalous: 229
+False positive rate on normal: 11.48%
+
+Confusion matrix (rows=true, cols=pred):
+           Pred 0    Pred 1
+True 0 |    1765      229
+True 1 |     115      241
+
+Model-only anomalies (flagged with no fault flag): 229
+
+Early detections (<= 15.00s before fault flag): 1 / 1 (100.00%)
+Mean early lead time: 9.950 s
+```
+
 ## Deployment to Coral Dev Board
 Ensure connection to your board via this [guide](https://gweb-coral-full.uc.r.appspot.com/docs/dev-board/get-started/#connect-via-mdt)
 ```bash
